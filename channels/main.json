@@ -1,9 +1,9 @@
 {
   "certificate_sha256": "823ff9afe9baad124cbb73cb223cfa1dc18478a07158b7be039b99e0fed66dd4",
   "package": "org.focus.mobile",
-  "sha256": "7d63feb928abd737aa8d1085efdd9468e6b735dc76b026f560c86e34456f3557",
+  "sha256": "9f2ea42a839f658f927f4bedcfaf513acc80c21429c291cecb55809f82217d33",
   "size": 4415096,
-  "source_revision": "f7c396e8eb2dd13408484a79dfa345b416316c38",
-  "version": "1.16.1",
-  "version_code": 22
+  "source_revision": "6b5f8df648eff86d48ed2eb0309f3e5535f787d4",
+  "version": "1.16.2",
+  "version_code": 23
 }
